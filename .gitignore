@@ -1,0 +1,22 @@
+# Dataset (large image files)
+crop_dataset/
+
+# Trained model files (heavy binaries)
+*.keras
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.pt
+*.pth
+*.pkl
+*.tflite
+
+# Archives
+*.zip
+*.tar.gz
+
+# Jupyter & macOS
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/

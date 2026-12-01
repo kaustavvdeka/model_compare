@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+      potato       0.98      0.98      0.98      2771
+      tomato       0.99      0.99      0.99      4333
+
+    accuracy                           0.99      7104
+   macro avg       0.98      0.99      0.98      7104
+weighted avg       0.99      0.99      0.99      7104
